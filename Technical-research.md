@@ -51,7 +51,7 @@ When using a template engine within JavaScript it's crucial that you make a 'vie
 
 Here is some code from my application:
 `
-<%- include('header'); -%>
+    <%- include('header'); -%>
 
 
     <h2 class="gf_heading">Welcome to <%= data.name %>'s profile! </h2>
@@ -76,7 +76,6 @@ Here is some code from my application:
 
     </article>
 
-
 `
 
 ### Linters
@@ -88,3 +87,8 @@ _What do I use_
 _What are packages?_
 
 _Which do I use_
+
+
+**Sources**
+
+Lab-2. (2020). [Presentatieslides]. Geraadpleegd van https://docs.google.com/presentation/d/1DM7uDHM47PPvr3qjULJF-9qeP8StxW-BS8sSZWMLzYQ/edit#slide=id.g7ded24fd78_0_1941
