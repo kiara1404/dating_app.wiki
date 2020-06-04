@@ -10,9 +10,33 @@ At the start of this project I was adviced to move away from Brackets so I insta
 I am still learning how to use all the different types of features of this editor. The one thing I really missed moving away from Brackets was the 'Live preview' feature but I made it work.
 I even installed some extensions that I find really handy.
 
-### Templating
-_What is templating?_
+### Template engine
+The first time I got to work with a template engine was during my internship at CrossmarX. They developed their own studio that makes creating your own application a lot easier. The language they used to template was Velocity. I had never heard of this but it was actually very easy to learn and use. You can use it through your HTML.
+Here a short example from the test application I built there:
+`.      #set($articles = $session.getTable('article'))
 
+	#foreach($article in $articles)
+	<div class="block">
+		#if($article.isAllowedToUpdate())
+		<div class="btn-update">
+			<a href="$article.getEditUrl()">Edit</a>
+		</div>
+		#end
+		
+		<div class="blogpost">
+		#set($url = $article.getUrl())
+		#set($id = $article.get('id'))
+		#set($comments = $article.getConnectedTable('comment'))
+	
+		
+			<h2>$article.get('titel')</h2>
+			
+			#if($article.get('foto'))
+				<img src="$article.getBlobUrl('foto')" alt='' height="200px">
+			#end
+			`
+_What is templating?_
+Templating 
 
 _What templating engine I use_
 
