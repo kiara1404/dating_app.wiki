@@ -8,9 +8,8 @@
 
 **Ideation**  
 [Wireframes](https://github.com/kiara1404/dating_app/wiki/Wireframes)      
-Requirements List
+[Style guide](https://github.com/dating_app/wiki/Style-guide) 
 
 
-**Design**  
-[Style guide](https://github.com/dating_app/wiki/Style-guide)   
+**Creation**    
 [Static website](https://kiara1404.github.io/dating_app/static-site/index.html)   
