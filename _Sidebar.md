@@ -4,7 +4,7 @@
 **Research**  
 [Benchmark](https://github.com/kiara1404/dating_app/wiki/Benchmark)   
 [Job story](https://github.com/kiara1404/dating_app/wiki/Job-story)  
-Technical research
+[Technical research](https://github.com/kiara1404/dating_app/wiki/Technical-research)
 
 **Ideation**  
 Wireframes   
