@@ -38,14 +38,45 @@ Here a short example from the test application I built there:
 				<img src="$article.getBlobUrl('foto')" alt='' height="200px">
 			#end
 			`
-_What is templating?_
+_What is templating?_   
 I find it very hard to explain what a template engine does in English so I cited the explanation from the backend presentation:
 > 'A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client.'
 
- 
+There are quite some different templating engines. The ones we learned about during the lectures were EJS and Handlebars but I also know that you can use a templating engine with Wordpress and they use PHP as a script language.
 
 _What templating engine do I use_
+I chose to use EJS based on some research between Handelebars and EJS. I thought EJS felt a little more familiar to me.
+When using a template engine within JavaScript it's crucial that you make a 'view' folder. In this folder you put all your templating files.
 
+Here is some code from my application:
+`
+<%- include('header'); -%>
+
+
+    <h2 class="gf_heading">Welcome to <%= data.name %>'s profile! </h2>
+    <article class="gf_wrapper">
+        <ul class="gf_person">
+            <li>
+                <h3 class="gf_person_name"><%= data.name %></h3>
+            </li>
+            <li>
+                <p class="gf_person_age"><%= data.age %></p>
+            </li>
+            <li>
+                <p class="gf_person_place"><%= data.place %></p>
+            </li>
+            <li>
+                <img src="img/man.jpeg" alt="" class="gf_person_img"></li>
+            <li>
+                <p class="gf_person_bio"><%= data.bio %></p>
+            </li>
+        </ul>
+        
+
+    </article>
+
+
+`
 
 ### Linters
 _What are linters?_
