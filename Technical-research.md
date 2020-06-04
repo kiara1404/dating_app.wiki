@@ -16,7 +16,7 @@ Here a short example from the test application I built there:
 `     
 
 
-        #set($articles = $session.getTable('article'))
+       #set($articles = $session.getTable('article'))
 
 	#foreach($article in $articles)
 	<div class="block">
@@ -39,9 +39,9 @@ Here a short example from the test application I built there:
 			#end
 			`
 _What is templating?_
-A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client.
+I find it very hard to explain what a template engine does in English so I cited the explanation from the backend presentation:
+> 'A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client.'
 
-***
  
 
 _What templating engine do I use_
