@@ -23,3 +23,6 @@ _What are linters?_
 _What do I use_
 
 ### Packages
+_What are packages?_
+
+_Which do I use_
