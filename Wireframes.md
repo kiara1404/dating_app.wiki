@@ -2,6 +2,6 @@ For my application I designed mobile-first. I really want the users to use it on
 
 **Wireframe**
 
-![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/wireframe_mobile.png?raw=true width=250px)
+![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/wireframe_mobile.png?raw=true :height="700px" width="400px")
 
 ![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/wireframe_desktop.png?raw=true)
