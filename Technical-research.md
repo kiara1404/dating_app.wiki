@@ -50,6 +50,7 @@ I chose to use EJS based on some research between Handelebars and EJS. I thought
 When using a template engine within JavaScript it's crucial that you make a 'view' folder. In this folder you put all your templating files.
 
 Here is some code from my application:
+This example is for a detail page of people from my database, their profiles. 
 `
     <%- include('header'); -%>
 
@@ -92,3 +93,6 @@ _Which do I use_
 **Sources**
 
 Lab-2. (2020). [Presentatieslides]. Geraadpleegd van https://docs.google.com/presentation/d/1DM7uDHM47PPvr3qjULJF-9qeP8StxW-BS8sSZWMLzYQ/edit#slide=id.g7ded24fd78_0_1941
+
+Tate, D. (2018, 13 maart). JavaScript Templating What is Templating? Geraadpleegd op 4 juni 2020, van https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+
