@@ -4,7 +4,7 @@
 ### Week 1
 [Benchmark](https://github.com/kiara1404/cmd_tech_dating-app/wiki/Benchmark)   
 [Style guide](https://github.com/dating_app/wiki/Style-guide)  
-[Job stories](https://github.com/kiara1404/dating_app/wiki/Job-story)
+[Job story](https://github.com/kiara1404/dating_app/wiki/Job-story)
 
 ### Week 2
 CLI  
