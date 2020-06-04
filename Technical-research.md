@@ -1,8 +1,8 @@
 ### Code editors
 **Brackets**  
 When I started my study at Communication & Multimedia design I didn't write any code for years. I completed an informatica course at my high school but I don't even remember what code editor I used at that time.
-For the people who didn't already had a code editor, Brackets was recommended.  
-I've used Brackets for over a year. I thought it was a fine editor, especially after installing some expansions like 'Beautify'.
+For the people who didn't already had a code editor, Brackets was recommended.   
+I've used Brackets for over a year. I thought it was a fine editor, especially after installing some expansions like 'Beautify'.  
 Another feauture I really liked was the 'Live preview'. This made seeing the changes in my project very fast and easy. It didn't always work though.
 
 **Visual Studio Code**  
