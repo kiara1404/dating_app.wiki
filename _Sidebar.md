@@ -7,8 +7,7 @@
 [Technical research](https://github.com/kiara1404/dating_app/wiki/Technical-research)
 
 **Ideation**  
-Wireframes   
-Happy flow   
+[Wireframes](https://github.com/kiara1404/dating_app/wiki/Wireframes)      
 Requirements List
 
 
