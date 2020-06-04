@@ -7,9 +7,8 @@
 Technical research
 
 **Ideation**  
-Sketches  
-Happy flow
-Wireframes  
+Wireframes   
+Happy flow 
 Requirements List
 
 
