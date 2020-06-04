@@ -9,6 +9,7 @@ Another feauture I really liked was the 'Live preview'. This made seeing the cha
 At the start of this project I was adviced to move away from Brackets so I installed Visual Studio Code. This was very easy to learn and I really liked I can choose a theme and adjust it to my liking.  
 I am still learning how to use all the different types of features of this editor. The one thing I really missed moving away from Brackets was the 'Live preview' feature but I made it work.
 I even installed some extensions that I find really handy.
+Another feature I found very interesting but really useful along the way is the built-in terminal. When I was working on the back-end side of my application I learned how quick, easy and useful this feature was; I didn't need to switch applications when testing my code.
 
 ### Template engine
 The first time I got to work with a template engine was during my internship at CrossmarX. They developed their own studio that makes creating your own application a lot easier. The language they used to template was Velocity. I had never heard of this but it was actually very easy to learn and use. You can use it through your HTML.
@@ -46,10 +47,10 @@ There are quite some different templating engines. The ones we learned about dur
 
 **What templating engine do I use**
 
-I chose to use EJS based on some research between Handelebars and EJS. I thought EJS felt a little more familiar to me.
+I chose to use EJS based on some research between Handelebars and EJS. I thought EJS felt a little more familiar to me because you also use the angle brackets, just like HTML. 
 When using a template engine within JavaScript it's crucial that you make a 'view' folder. In this folder you put all your templating files.
 
-Here is some code from my application:
+Here is some code from my application:  
 This example is for a detail page of people from my database, their profiles. 
 `
     <%- include('header'); -%>
@@ -80,19 +81,29 @@ This example is for a detail page of people from my database, their profiles.
 `
 
 ### Linters
-_What are linters?_
+**What are linters?**  
+Javascript linters are a way to increase the quality of your code. They detect (potential) bugs while you're writing your code and they will give you a warning. They inspect the written code and then analyze it.
+If any of your code is not correctly defined by the linter a warning is shown. This warning tells you and explains what part of the code might be the cause of the error.
 
-_What do I use_
+ESlint is one the most known JavaScript linters and is built in most text-editors. 
+> Preprocess code, use custom parsers, and write your own rules that work alongside ESLint's built-in rules. You can customize ESLint to work exactly the way you need it for your project. (https://eslint.org/, 2020)
+
 
 ### Packages
-_What are packages?_
+**What are packages?**
+> "A package is a reusable piece of software which can be downloaded from a global registry into a developer’s local environment. Each package may or may not depend on other packages."(https://www.freecodecamp.org/news/javascript-package-managers-101-9afd926add0a/, 2020)
+
 
 _Which do I use_
 
 
 **Sources**
+EJS: Docs. (z.d.). Geraadpleegd op 27 mei 2020, van https://ejs.co/#docs
 
 Lab-2. (2020). [Presentatieslides]. Geraadpleegd van https://docs.google.com/presentation/d/1DM7uDHM47PPvr3qjULJF-9qeP8StxW-BS8sSZWMLzYQ/edit#slide=id.g7ded24fd78_0_1941
 
 Tate, D. (2018, 13 maart). JavaScript Templating What is Templating? Geraadpleegd op 4 juni 2020, van https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+
+What are JavasScript linters. (2015, 5 november). Geraadpleegd op 4 juni 2020, van https://www.codereadability.com/what-are-javascript-linters/
+
 
