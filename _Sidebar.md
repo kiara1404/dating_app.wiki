@@ -14,4 +14,4 @@ Requirements List
 
 **Design**  
 [Style guide](https://github.com/dating_app/wiki/Style-guide)   
-[Static website](https://kiara1404.github.io/dating_app/index.html)   
+[Static website](https://kiara1404.github.io/dating_app/static-site/index.html)   
