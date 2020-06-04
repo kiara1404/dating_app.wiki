@@ -41,7 +41,7 @@ Here a short example from the test application I built there:
 			`
 **What is templating?**  
 I find it very hard to explain what a template engine does in English so I cited the explanation from the backend presentation:
-> 'A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client.'
+> "A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client." 
 
 There are quite some different templating engines. The ones we learned about during the lectures were EJS and Handlebars but I also know that you can use a templating engine with Wordpress and they use PHP as a script language.
 
@@ -86,15 +86,25 @@ Javascript linters are a way to increase the quality of your code. They detect (
 If any of your code is not correctly defined by the linter a warning is shown. This warning tells you and explains what part of the code might be the cause of the error.
 
 ESlint is one the most known JavaScript linters and is built in most text-editors. 
-> Preprocess code, use custom parsers, and write your own rules that work alongside ESLint's built-in rules. You can customize ESLint to work exactly the way you need it for your project. (https://eslint.org/, 2020)
+> "Preprocess code, use custom parsers, and write your own rules that work alongside ESLint's built-in rules. You can customize ESLint to work exactly the way you need it for your project." (https://eslint.org/, 2020)
 
 
 ### Packages
 **What are packages?**
 > "A package is a reusable piece of software which can be downloaded from a global registry into a developer’s local environment. Each package may or may not depend on other packages."(https://www.freecodecamp.org/news/javascript-package-managers-101-9afd926add0a/, 2020)
 
+The goal of using packages is to make your life easier. Nobody told you that you have to do everything by yourself, as long you mention and credit the creator.
 
-_Which do I use_
+**Which do I use**
+For my application I use Node.js and I have been using NPM, the world largest software registry. Here you can find all kinds of packages for different goals. 
+
+The packages I have been using in my project are:
+* array-find
+* body-parser
+* express
+* mongodb
+* slug
+* nodemon
 
 
 **Sources**
@@ -105,5 +115,7 @@ Lab-2. (2020). [Presentatieslides]. Geraadpleegd van https://docs.google.com/pre
 Tate, D. (2018, 13 maart). JavaScript Templating What is Templating? Geraadpleegd op 4 juni 2020, van https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
 
 What are JavasScript linters. (2015, 5 november). Geraadpleegd op 4 juni 2020, van https://www.codereadability.com/what-are-javascript-linters/
+
+Doe, J. (z.d.). What is npm. Geraadpleegd op 4 juni 2020, van https://www.w3schools.com/whatis/whatis_npm.asp
 
 
