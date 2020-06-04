@@ -13,7 +13,7 @@ I even installed some extensions that I find really handy.
 ### Template engine
 The first time I got to work with a template engine was during my internship at CrossmarX. They developed their own studio that makes creating your own application a lot easier. The language they used to template was Velocity. I had never heard of this but it was actually very easy to learn and use. You can use it through your HTML.
 Here a short example from the test application I built there:
-`.      #set($articles = $session.getTable('article'))
+`      #set($articles = $session.getTable('article'))
 
 	#foreach($article in $articles)
 	<div class="block">
