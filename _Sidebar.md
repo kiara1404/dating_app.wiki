@@ -3,7 +3,7 @@
 ## **PROJECT TECH**
 **Research**  
 [Benchmark](https://github.com/kiara1404/cmd_tech_dating-app/wiki/Benchmark)   
-[Job story](https://github.com/kiara1404/dating_app/wiki/Job-story)
+[Job story](https://github.com/kiara1404/dating_app/wiki/Job-story)  
 Technical research
 
 **Ideation**  
