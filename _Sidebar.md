@@ -8,7 +8,7 @@
 
 **Ideation**  
 [Wireframes](https://github.com/kiara1404/dating_app/wiki/Wireframes)      
-[Style guide]() 
+[Style guide](https://github.com/kiara1404/dating_app/wiki/Style-guide) 
 
 
 **Creation**    
