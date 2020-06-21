@@ -12,4 +12,12 @@
 
 
 **Creation**    
-[Static website](https://kiara1404.github.io/dating_app/static-site/index.html)   
+[Static website](https://kiara1404.github.io/dating_app/static-site/index.html)     
+
+
+## **FRONTEND DEVELOPMENT**
+[Progressive Enhancement](https://github.com/kiara1404/dating_app/wiki/Progressive-Enhancement)  
+[Scope](https://github.com/kiara1404/dating_app/wiki/Scope)  
+[Context](https://github.com/kiara1404/dating_app/wiki/Context)  
+[Hoisting](https://github.com/kiara1404/dating_app/wiki/Hoisting)  
+[Closures](https://github.com/kiara1404/dating_app/wiki/Closures)   
