@@ -15,3 +15,5 @@ So here above you see different phases of making and decorating a cake. Without 
 This works the same when building an application. You'll start of with the basic ingredients, (HTML) so that you'll have a strong foundation to work with.   
 After this step, you can start with the appearance of the cake, make it look prettier and adjust it to your liking. This is where you'll start implementing CSS in your application. 
 For the last step, you'll want to add some extras to the cake, like candles. This transforms the cake and functionality. This is when you start using JavaScript to change or modify functionalities within your application. 
+
+The styling and extra functionalities will help improve the user experience of your application but because you built it using Progressive Enhancement, the main content will be available for almost all users on the web. 
