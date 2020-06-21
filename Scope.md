@@ -8,7 +8,6 @@ Variables have a certain kind of accessibility. There's three different kind of 
 
 * Global scope
 * Local scope
-* Nested , or lexical scope 
 
 #### **Global scope**
 Global scope is when you can access variables anytime within your code. They are declared outside of functions.
