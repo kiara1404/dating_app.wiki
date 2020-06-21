@@ -17,3 +17,11 @@ After this step, you can start with the appearance of the cake, make it look pre
 For the last step, you'll want to add some extras to the cake, like candles. This transforms the cake and functionality. This is when you start using JavaScript to change or modify functionalities within your application. 
 
 The styling and extra functionalities will help improve the user experience of your application but because you built it using Progressive Enhancement, the main content will be available for almost all users on the web. 
+
+
+### Sources
+
+Progressive Enhancement . (z.d.). [illustration]. Geraadpleegd van https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323
+
+Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd op 12 mei 2020, van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+
