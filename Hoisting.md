@@ -4,9 +4,11 @@
 * MDN Web docs types that this is not what really happens, everything stays exactly where you typed them within your code but all the variable and function declarations are put into memory during the compile phase.
 * Only declarations are hoisted.
 
-     `console.log(name); ` 
-     `let name;  `
-     `name = "Kiara"; ` 
+     `
+      console.log(name); `     
+     `let name;  `    
+     `name = "Kiara";
+                      `     
 
 If you'd type this in your console, you'd get an error saying that name is undefined. This is because the declaration of the variable gets stored in memory, the value does not.
 
