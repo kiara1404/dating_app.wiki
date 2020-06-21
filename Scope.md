@@ -22,7 +22,7 @@ The variable message can be used anytime in your code and you will see 'Hello' i
 #### **Local scope**
 Local scope is when a variable is defined within a function. These variables will not always be accessible. 
 
-`          if (true) {`
+          `if (true) {`
           `const message = 'Hello';`
           `}`
           `console.log(message); // ReferenceError: message is not defined `
