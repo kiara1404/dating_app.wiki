@@ -8,7 +8,15 @@ Variables have a certain kind of accessibility. There's three different kind of 
 
 * Global scope
 * Local scope
-* Nested , or lexical scope
+* Nested , or lexical scope 
+
+#### **Global scope**
+Global scope is when you can access variables anytime within your code. They are declared outside of functions.
+    
+
+      `const message = 'Hello';`
+      `console.log(message); // 'Hello'`
+
 ### Sources  
 
 Functions :: Eloquent JavaScript. (z.d.). Geraadpleegd op 20 juni 2020, van https://eloquentjavascript.net/03_functions.html
