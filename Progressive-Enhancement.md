@@ -1,3 +1,4 @@
+### What is PE?
 Progressive Enhancement is a method or strategy for developing websites and web applications. It emphasizes core web page content first, such as HTML. 
 
 This is how wikipedia describes PE:
