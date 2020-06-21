@@ -19,7 +19,12 @@ For the last step, you'll want to add some extras to the cake, like candles. Thi
 The styling and extra functionalities will help improve the user experience of your application but because you built it using Progressive Enhancement, the main content will be available for almost all users on the web. 
 
 ### How I used PE within my application
-![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/Screenshot%202020-06-21%20at%2015.46.56.png?raw=true)
+I started out by building an register form in HTML. Without styling it doesn't look good at all but it's accessible. The page is really basic and doesn't contain a lot of HTML at all. There's a logo that you can't see because it's white.
+![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/Screenshot%202020-06-21%20at%2015.46.56.png?raw=true)  
+
+After implementing CSS the page looks completely different, it's sure is easier on the eyes.
+![](https://github.com/kiara1404/dating_app/blob/master/img_wiki/Screenshot%202020-06-21%20at%2015.49.27.png?raw=true)
+
 
 
 ### Sources
