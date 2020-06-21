@@ -8,6 +8,7 @@ Variables have a certain kind of accessibility. There's three different kind of 
 
 * Global scope
 * Local scope
+* Nested or lexical scope
 
 #### **Global scope**
 Global scope is when you can access variables anytime within your code. They are declared outside of functions.
@@ -26,7 +27,13 @@ Local scope is when a variable is defined within a function. These variables wil
           `}`
           `console.log(localScope); // ReferenceError: message is not defined `
 
-As you can see in the example the variable is defined within the function but it's called outside of the function. This will give an error message because the variable only 'exists' within the function. If you'd place `console.log(localScope` within the if statement, you'd see the variable in your console.
+As you can see in the example the variable is defined within the function but it's called outside of the function. This will give an error message because the variable only 'exists' within the function. If you'd place `console.log(localScope` within the if statement, you'd see the variable in your console.  
+
+#### **Nested or lexical scope**
+> Lexical scoping (sometimes known as static scoping ) is a convention used with many programming languages that sets the scope (range of functionality) of a variable so that it may only be called (referenced) from within the block of code in which it is defined. (https://whatis.techtarget.com/definition/lexical-scoping-static-scoping)
+
+
+
 ### Sources  
 
 Functions :: Eloquent JavaScript. (z.d.). Geraadpleegd op 20 juni 2020, van https://eloquentjavascript.net/03_functions.html
