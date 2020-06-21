@@ -1,7 +1,7 @@
 ### What is PE?
 Progressive Enhancement is a method or strategy for developing websites and web applications. It emphasizes core web page content first, such as HTML. 
 
-This is how wikipedia describes PE:
+This is how wikipedia describes PE, I've added this because it's explanation was very clear to me:
 > Progressive enhancement is a strategy for web design that emphasizes core web page content first. This strategy then progressively adds more nuanced and technically rigorous layers of presentation and features on top of the content as the end-user’s browser/Internet connection allow. 
 
 The benefits of this strategy are that all users of the web can still access web applications and/or websites without failure. The content and functionality are still available for everyone.
@@ -24,4 +24,6 @@ The styling and extra functionalities will help improve the user experience of y
 Progressive Enhancement . (z.d.). [illustration]. Geraadpleegd van https://cdn.shopify.com/s/files/1/0533/2089/files/partners_blog_progressive_enhancement_hero_e1db29d2-6a0e-4df9-8ed9-5888d27940e0.gif?v=1487161323
 
 Tse, T. (2017, 15 februari). What is Progressive Enhancement and Why Should You Care? Geraadpleegd op 12 mei 2020, van https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-care
+
+Wikipedia contributors. (2020, 5 juni). Progressive enhancement. Geraadpleegd op 12 mei 2020, van https://en.wikipedia.org/wiki/Progressive_enhancement
 
