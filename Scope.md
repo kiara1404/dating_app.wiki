@@ -17,6 +17,17 @@ Global scope is when you can access variables anytime within your code. They are
       `const message = 'Hello';`
       `console.log(message); // 'Hello'`
 
+The variable message can be used anytime in your code and you will see 'Hello' in your console because it's defined outside of a function.
+
+#### **Local scope**
+Local scope is when a variable is defined within a function. These variables will not always be accessible. 
+
+`          if (true) {`
+          `const message = 'Hello';`
+          `}`
+          `console.log(message); // ReferenceError: message is not defined `
+
+
 ### Sources  
 
 Functions :: Eloquent JavaScript. (z.d.). Geraadpleegd op 20 juni 2020, van https://eloquentjavascript.net/03_functions.html
